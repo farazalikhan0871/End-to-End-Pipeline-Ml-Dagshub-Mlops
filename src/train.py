@@ -13,7 +13,7 @@ import mlflow
 
 os.environ['MLFLOW_TRACKING_URI']="https://dagshub.com/farazalikhan0871/machinelearningpipeline.mlflow"
 os.environ['MLFLOW_TRACKING_USERNAME']="farazalikhan0871"
-os.environ["MLFLOW_TRACKING_PASSWORD"]="d5d50a59636740b85f8defa7822177eb0e32a99e"
+os.environ["MLFLOW_TRACKING_PASSWORD"]="use ur password here"
 
 
 def hyperparameter_tuning(X_train,y_train,param_grid):
