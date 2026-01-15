@@ -1,0 +1,11 @@
+preprocess:
+  input: data/raw/data.csv   # Starting file (messy data)
+  output: data/processed/data.csv  # Where to save cleaned data
+
+train:
+  data: data/raw/data.csv         # Which data file to use
+  model: models/model.pkl         # Where to save the trained model
+  random_state: 42                # Random seed (for same results every time)
+  n_estimators: 100               # Number of decision trees (100 trees)
+  max_depth: 5                    # How deep each tree can grow
+  
